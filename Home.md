@@ -1,1 +1,1 @@
-Welcome to the AutoHotKey wiki!
+欢迎来到 AutoHotKey 的 Wiki。
