@@ -1,0 +1,1 @@
+欢迎来到我的自定义 AutoHotKey 的 Wiki。
